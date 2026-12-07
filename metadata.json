@@ -1,0 +1,6 @@
+{
+  "name": "Farmácia JOYFARMA",
+  "description": "Farmácia JOYFARMA na Rotunda do Camama, Luanda, Angola. Atendimento 24 horas por dia, 7 dias por semana. Medicamentos, vitaminas, suplementos, dermocosmética, envio de receitas médicas e entregas gratuitas ao domicílio em Luanda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

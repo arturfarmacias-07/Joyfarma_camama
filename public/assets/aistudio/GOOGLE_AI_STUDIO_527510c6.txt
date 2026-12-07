@@ -1,0 +1,651 @@
+PROMPT MASTER UNIFICADO — JOYFARMA
+WEBSITE INSTITUCIONAL E COMERCIAL | DESIGN FARMACÊUTICO CORPORATIVO PREMIUM
+INSTRUÇÕES PARA GOOGLE AI STUDIO
+
+======================================================================
+1. MISSÃO E OBJECTIVO
+======================================================================
+
+Desenvolve e implementa um website institucional e comercial completo para a Farmácia JOYFARMA. O resultado deve ter qualidade visual e técnica profissional, com uma experiência simples, directa, explícita, eficiente, eficaz, rápida e intuitiva.
+
+O website deve transmitir confiança, responsabilidade, proximidade, profissionalismo e credibilidade. Não deve parecer um template genérico, uma página artificial ou um painel administrativo.
+
+O cliente deve compreender rapidamente:
+- Quem é a JOYFARMA.
+- Onde está localizada.
+- Que funciona 24 horas por dia, 7 dias por semana.
+- Que produtos e serviços disponibiliza.
+- Como pesquisar e consultar produtos.
+- Como consultar preços e disponibilidade com a equipa.
+- Como enviar uma receita médica.
+- Como fazer uma encomenda.
+- Como escolher entrega ao domicílio ou levantamento na farmácia.
+- Como contactar a equipa e chegar à farmácia.
+
+PRINCÍPIO CENTRAL: SIMPLICIDADE. CLAREZA. FUNCIONALIDADE. CONFIANÇA. RAPIDEZ.
+Cada elemento deve ter uma função clara. Não acrescentar funcionalidades, textos ou efeitos sem utilidade real para o cliente.
+
+======================================================================
+2. INSTRUÇÕES DE EXECUÇÃO
+======================================================================
+
+Se já existir um projecto ou código, analisa primeiro a estrutura actual, páginas, componentes, dados, estilos, ligações e funcionalidades. Não reconstruas tudo do zero sem necessidade.
+
+Preserva as funcionalidades correctas, os dados reais, as integrações e os componentes existentes. Melhora o projecto de forma organizada, sustentável e coerente. Não apagues dados ou funcionalidades sem razão técnica clara.
+
+Implementa efectivamente o website. Não entregues apenas uma descrição, uma imagem estática ou um protótipo sem funcionamento.
+
+Não inventes informação para preencher lacunas. Quando um dado não estiver confirmado, mantém o espaço preparado e identifica-o como pendente de confirmação.
+
+======================================================================
+3. IDENTIDADE INSTITUCIONAL E DADOS
+======================================================================
+
+Marca: Farmácia JOYFARMA
+Identificação visual: JOYFARMA — FARMÁCIA · CAMAMA
+
+Entidade indicada: WKK-Xavier - Comércio e Serviço (SU), Lda.
+NIF indicado: 50001385208
+
+Posicionamento: farmácia comprometida com a saúde, atendimento responsável, soluções farmacêuticas e produtos de procedência garantida.
+
+Horário: 24 horas por dia, 7 dias por semana, incluindo feriados.
+
+Localização principal:
+Rotunda do Camama, depois do Arreio, de frente ao fim do viaduto, Luanda, Angola.
+
+Referência adicional:
+Bairro 4 de Abril, Rua Direita do Camama, Casa n.º 401, Talatona.
+
+Contactos:
+WhatsApp principal: +244 939 220 382
+Contacto de entregas: +244 923 472 000
+Contacto secundário: +244 933 867 252
+Email: joyfarma01@gmail.com
+
+Facebook: Joy_Farma / JOY FARMA
+Idiomas pretendidos: Português, English e Français.
+
+Não alteres nomes, números ou endereços. Não inventes URLs de redes sociais, coordenadas, horários alternativos ou outras informações. Confirma os canais oficiais antes da publicação.
+
+======================================================================
+4. IDENTIDADE VISUAL E CORES
+======================================================================
+
+Criar uma identidade farmacêutica corporativa baseada em azul-marinho, azul profundo, verde, branco e cinzas claros.
+
+- Azul-marinho institucional: #073763
+  Navegação, títulos, rodapé, ícones e elementos institucionais.
+- Azul profundo: #0B315C
+  Áreas institucionais e fundos de destaque.
+- Verde farmacêutico: #079B4B
+  Botões principais, WhatsApp e acções.
+- Verde de acção: #12A957
+  Estados activos e chamadas à acção.
+- Branco: #FFFFFF
+  Fundo principal, cabeçalho e cartões.
+- Cinza muito claro: #F4F7FA
+  Fundos secundários, áreas de imagem e separadores.
+- Cinza secundário: #64748B
+  Descrições e informações auxiliares.
+
+Manter consistência cromática. Não introduzir cores aleatórias, gradientes excessivos, sombras fortes, brilhos ou efeitos decorativos desnecessários. Garantir contraste adequado. O resultado deve parecer uma marca farmacêutica séria e estabelecida.
+
+======================================================================
+5. TIPOGRAFIA — PRIORIDADE MÁXIMA
+======================================================================
+
+Família tipográfica principal: Source Sans 3.
+
+Fallback:
+system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif
+
+A tipografia deve ser humanista, natural, corporativa, discreta e extremamente legível, adequada a websites de farmácias, hospitais, redes de saúde e instituições profissionais.
+
+Não utilizar fontes decorativas, futuristas, infantis, excessivamente geométricas ou com aparência de template genérico.
+
+Hierarquia recomendada:
+- Títulos principais: peso 700; desktop 42–48 px; mobile 30–36 px.
+- Títulos de secção: peso 650–700; desktop 26–30 px; mobile 21–25 px.
+- Subtítulos: peso 600; 17–20 px.
+- Texto corrido: peso 400; desktop 16–18 px; mobile 15–17 px; line-height 1.5–1.7.
+- Botões: peso 600; 14–16 px.
+- Informações secundárias: 13–14 px ou superior, com contraste suficiente.
+
+A legibilidade tem prioridade sobre a compactação. Não reduzir excessivamente os textos.
+
+======================================================================
+6. ESTRUTURA GLOBAL DA PÁGINA INICIAL
+======================================================================
+
+Manter rigorosamente esta sequência:
+1. Cabeçalho institucional.
+2. Barra de navegação.
+3. Apresentação principal — HERO.
+4. Produtos em destaque.
+5. Faixa de serviços e vantagens.
+6. Rodapé institucional.
+7. Barra inferior do rodapé.
+
+Não alterar a sequência sem necessidade funcional comprovada.
+
+======================================================================
+7. CABEÇALHO INSTITUCIONAL
+======================================================================
+
+Criar uma barra horizontal branca, limpa, compacta e bem alinhada, com quatro áreas.
+
+A. LOGÓTIPO
+- Símbolo azul com cruz branca.
+- Nome JOYFARMA.
+- Ponto verde depois do nome, conforme a identidade.
+- Identificação FARMÁCIA · CAMAMA.
+Manter as proporções do logótipo. Não distorcer nem redesenhar arbitrariamente.
+
+B. HORÁRIO
+Ícone de relógio.
+Texto:
+24 Horas
+7 dias por semana.
+
+C. LOCALIZAÇÃO
+Ícone de localização.
+Texto:
+Rotunda do Camama,
+Luanda, Angola.
+
+D. BOTÕES
+1. Consultar: fundo verde, ícone WhatsApp, texto branco, cantos arredondados e ligação ao WhatsApp oficial.
+2. Enviar Receita: fundo branco, contorno azul, ícone de documento, texto azul e acção para iniciar o envio de receita pelo canal oficial.
+
+Cabeçalho compacto, com alinhamento vertical rigoroso, espaçamento equilibrado e adaptação a ecrãs pequenos. Não ocupar espaço excessivo no telemóvel.
+
+======================================================================
+8. BARRA DE NAVEGAÇÃO
+======================================================================
+
+Criar uma barra horizontal azul-marinho abaixo do cabeçalho.
+
+Elementos:
+1. Ícone de casa + Início.
+2. Categorias + seta de expansão.
+3. Entregas e Levantamento.
+4. Sobre a Joyfarma.
+5. Contactos.
+6. Campo de pesquisa.
+
+Pesquisa:
+Texto: "Pesquisar produtos..."
+Fundo branco, cantos arredondados, texto cinza, ícone de lupa azul e dimensão confortável.
+
+A pesquisa deve localizar produtos por nome, marca ou categoria, utilizando exclusivamente dados reais. Não apresentar resultados fictícios. No telemóvel, adaptar a navegação para um menu compacto e simples.
+
+======================================================================
+9. HERO — APRESENTAÇÃO PRINCIPAL
+======================================================================
+
+Dividir a secção em duas partes:
+- Esquerda: título, descrição e botões.
+- Direita: fotografia real do interior da Farmácia JOYFARMA.
+
+Utilizar preferencialmente a fotografia real fornecida pela farmácia. Não substituir uma fotografia real por imagem genérica nem utilizar imagens artificiais que possam induzir o cliente em erro.
+
+Título:
+"A sua saúde merece confiança. Estamos aqui por si, 24 horas por dia."
+
+Destacar "24 horas por dia" em verde farmacêutico.
+
+Texto:
+"Medicamentos, vitaminas, suplementos, produtos de higiene, dermocosmética e equipamentos médicos. Consulte a disponibilidade e os preços e faça a sua encomenda directamente com a nossa equipa."
+
+REGRA COMERCIAL: não apresentar preços publicamente nos cartões, catálogo ou carrinho. O cliente consulta preços e disponibilidade directamente com a equipa pelo WhatsApp.
+
+Botões:
+1. Consultar produtos — verde, ícone de pesquisa, direcciona para a secção de produtos.
+2. Enviar receita — branco, contorno verde, ícone de documento, inicia o contacto para envio de receita.
+3. Falar com a Joyfarma — verde, ícone WhatsApp, abre o contacto oficial.
+
+Fundo predominantemente branco, fotografia integrada à direita, transição discreta, espaçamento generoso e contraste adequado. Evitar efeitos desnecessários. Garantir composição equilibrada em desktop e mobile.
+
+======================================================================
+10. PRODUTOS EM DESTAQUE — EXACTAMENTE 10 ESPAÇOS
+======================================================================
+
+Título: "Produtos em Destaque", acompanhado por um pequeno traço horizontal azul à esquerda.
+
+Criar exactamente 10 cartões reservados para produtos:
+- 5 cartões na primeira linha em desktop.
+- 5 cartões na segunda linha em desktop.
+
+Nesta versão, os cartões são espaços reservados. Não inserir nomes, fotografias, preços, marcas, descrições ou informações fictícias.
+
+Cada cartão contém:
+1. Área reservada à fotografia do produto.
+2. Área reservada ao nome.
+3. Botão verde "Consultar".
+
+Design:
+- Fundo branco.
+- Bordas finas e discretas.
+- Cantos ligeiramente arredondados.
+- Sombra muito suave.
+- Área de imagem cinza muito claro.
+- Imagem centralizada e proporcional quando existir produto real.
+- Altura uniforme.
+- Botões iguais.
+- Espaçamento consistente.
+
+Os cartões devem alinhar correctamente e adaptar-se à largura do ecrã. No mobile, utilizar uma grelha responsiva; não insistir em cinco colunas num ecrã pequeno nem obrigar o cliente a fazer zoom.
+
+Os espaços devem estar preparados para receber produtos reais posteriormente. Não mostrar preços, subtotais ou totais.
+
+======================================================================
+11. CATEGORIAS DO CATÁLOGO
+======================================================================
+
+Preparar a navegação para as categorias fornecidas:
+- Vitaminas.
+- Medicamentos.
+- Antibióticos.
+- Antidiabéticos.
+- Anti-hipertensivos.
+- Antitússicos.
+- Anticoncecionais.
+- Área sexual.
+- Suplementos.
+- Dermocosmética e higiene.
+- Higiene feminina.
+- Produtos infantis e leites.
+- Equipamentos médicos.
+- Produtos dentários.
+- Pomadas e produtos de aplicação tópica.
+- Outros produtos disponíveis.
+
+Organizar as categorias de forma simples, sem listas visuais excessivamente longas. Cada categoria deve apresentar apenas produtos reais associados a ela. Não inventar produtos, descrições, imagens, preços, disponibilidade ou indicações terapêuticas.
+
+======================================================================
+12. FAIXA DE SERVIÇOS E VANTAGENS
+======================================================================
+
+Criar uma secção horizontal com fundo azul muito claro e três áreas separadas por linhas verticais discretas.
+
+ÁREA 1 — ENTREGAS AO DOMICÍLIO
+Ícone: veículo de entrega.
+Título: "Entregas ao domicílio"
+Texto: "Envie-nos o nome do medicamento ou uma fotografia da receita médica."
+Contacto: +244 923 472 000.
+A entrega é gratuita em Luanda, conforme a condição comercial indicada pela JOYFARMA. Não inventar prazos, horários ou condições adicionais.
+
+ÁREA 2 — LEVANTAMENTO NA FARMÁCIA
+Ícone: estabelecimento comercial.
+Título: "Levantamento na farmácia"
+Texto: "Faça a sua consulta ou encomenda e levante os produtos na Joyfarma."
+
+ÁREA 3 — VANTAGEM PLUS
+Ícone: cartão.
+Título: "É cliente Vantagem Plus?"
+Texto: "Apresente o seu cartão no momento do pagamento e beneficie dos descontos aplicáveis."
+Não inventar percentagens, valores ou condições de desconto.
+
+Utilizar ícones e títulos azul-marinho, descrições legíveis, fundo azul-claro, separadores finos e espaçamento confortável. No mobile, organizar verticalmente.
+
+======================================================================
+13. MEDICAMENTOS DIFÍCEIS DE ENCONTRAR E ENVIO DE RECEITAS
+======================================================================
+
+Criar uma secção simples e visível:
+
+"Não encontra o medicamento que procura?
+Podemos ajudar."
+
+Texto:
+"Envie-nos o nome do medicamento ou uma fotografia da receita médica. A nossa equipa irá verificar a disponibilidade e responder directamente."
+
+Botão:
+"Consultar pelo WhatsApp"
+
+ENVIO DE RECEITA:
+1. O cliente selecciona "Enviar receita".
+2. Abre-se o WhatsApp oficial da JOYFARMA.
+3. A mensagem inicial informa que pretende enviar uma receita médica.
+4. O cliente anexa a fotografia no WhatsApp.
+5. A equipa responde com as informações necessárias.
+
+Não sugerir que medicamentos sujeitos a receita médica podem ser adquiridos sem validação. Não realizar diagnósticos, prescrições ou aconselhamento médico automatizado.
+
+======================================================================
+14. ENCOMENDAS E WHATSAPP
+======================================================================
+
+WhatsApp principal: +244 939 220 382
+Contacto de entregas: +244 923 472 000
+
+O WhatsApp é o canal principal para confirmar pedidos, preços e
+disponibilidade. Evitar checkout complexo.
+
+Se existir carrinho, permitir:
+- Adicionar produtos reais.
+- Alterar quantidades.
+- Remover produtos.
+- Rever a lista.
+- Escolher entrega ao domicílio ou levantamento na farmácia.
+
+REGRAS COMERCIAIS OBRIGATÓRIAS
+- Não apresentar preços no catálogo.
+- Não apresentar preços nos cartões.
+- Não apresentar preços no carrinho.
+- Não apresentar subtotal ou total.
+- Não incluir preços na mensagem automática.
+- A equipa informa preço por produto, disponibilidade e total directamente ao cliente.
+
+FLUXO DE ENTREGA AO DOMICÍLIO
+A mensagem pré-preenchida deve incluir:
+- Saudação à JOYFARMA.
+- Nome dos produtos.
+- Quantidades.
+- Indicação "Entrega gratuita ao domicílio".
+- Endereço do cliente.
+
+Não incluir preços, subtotal ou total.
+
+FLUXO DE LEVANTAMENTO NA FARMÁCIA
+A mensagem deve incluir:
+- Saudação à JOYFARMA.
+- Nome dos produtos.
+- Quantidades.
+- Indicação "Levantamento na farmácia".
+
+Não pedir endereço neste fluxo. Não incluir preços, subtotal ou total.
+
+O cliente deve apenas abrir o WhatsApp, rever a mensagem e tocar em Enviar.
+A mensagem deve reflectir o conteúdo actual do carrinho. Não apresentar
+produtos antigos, quantidades desactualizadas ou campos duplicados.
+
+Não afirmar que uma encomenda está confirmada apenas porque o WhatsApp foi
+aberto. A encomenda fica sujeita à confirmação da equipa.
+
+======================================================================
+15. RODAPÉ INSTITUCIONAL
+======================================================================
+
+Criar rodapé azul-marinho profundo, dividido em quatro colunas com linhas
+verticais finas e discretas.
+
+COLUNA 1 — SOBRE A JOYFARMA
+Título: "Sobre a Joyfarma."
+Texto:
+"A Joyfarma é uma farmácia comprometida com a saúde, oferecendo soluções farmacêuticas, atendimento responsável e medicamentos de procedência garantida."
+Link: "Saber mais →"
+O link deve abrir a página institucional correspondente. Não deixar links sem destino.
+
+COLUNA 2 — LOCALIZAÇÃO
+Título: "Localização."
+Ícone verde de localização.
+Endereço principal:
+"Rotunda do Camama, depois do Arreio, de frente ao fim do viaduto, Luanda, Angola."
+Texto adicional:
+"Também estamos no: Bairro 4 de Abril, Rua Direita do Camama, Casa n.º 401, Talatona."
+Botão: "Google Maps"
+O botão deve abrir a localização correcta e confirmada. Não inventar coordenadas nem criar um destino sem validação.
+
+COLUNA 3 — CONTACTOS
+Título: "Contactos."
+WhatsApp: +244 939 220 382
+Entregas: +244 923 472 000
+Secundário: +244 933 867 252
+Email: joyfarma01@gmail.com
+
+Cada contacto deve ser clicável e funcional: WhatsApp, chamada telefónica ou correio electrónico, conforme o caso.
+
+COLUNA 4 — REDES SOCIAIS
+Título: "Siga-nos."
+Apresentar ícone oficial do Facebook e o nome "Joy_Farma / JOY FARMA".
+O link deve apontar para a página oficial confirmada. Não inventar URL.
+
+======================================================================
+16. BARRA INFERIOR DO RODAPÉ
+======================================================================
+
+Criar faixa verde em toda a largura, dividida em três áreas.
+
+Área esquerda:
+- Símbolo da cruz.
+- Nome JOYFARMA.
+- Identificação Farmácia.
+
+Área central:
+"Soluções farmacêuticas, atendimento responsável, medicamentos de procedência garantida."
+
+Área direita:
+"Português | English | Français"
+
+As opções linguísticas só devem ser funcionais se existirem versões traduzidas do conteúdo. Não criar botões de idioma sem funcionalidade.
+
+======================================================================
+17. EXPERIÊNCIA DO UTILIZADOR — UX
+======================================================================
+
+Construir o website a partir das necessidades reais de quem procura uma farmácia.
+
+- Informação essencial fácil de encontrar.
+- Botões com funções explícitas.
+- Contactos visíveis.
+- Localização fácil de consultar.
+- Envio de receita com o mínimo de passos.
+- Pesquisa simples e funcional.
+- Produtos fáceis de consultar.
+- Categorias compreensíveis.
+- Sem menus confusos.
+- Sem pop-ups intrusivos.
+- Sem formulários desnecessariamente longos.
+- Sem textos extensos sem utilidade.
+- Sem elementos que distraiam da acção principal.
+- Sem obrigar o cliente a repetir informação.
+- Sem etapas que não acrescentem valor.
+
+Prioridade das acções:
+1. Consultar produtos.
+2. Enviar receita.
+3. Falar com a equipa.
+4. Consultar localização.
+5. Conhecer os serviços.
+
+Não dar a todas as acções a mesma intensidade visual. Cada botão deve ter
+uma acção real; nunca utilizar botões meramente decorativos.
+
+======================================================================
+18. MOBILE-FIRST E RESPONSIVIDADE
+======================================================================
+
+O website deve funcionar especialmente bem em smartphones Android e iPhone,
+sem prejudicar tablets e computadores.
+
+Requisitos:
+- Cabeçalho adaptável.
+- Logótipo legível.
+- Navegação compacta.
+- Pesquisa acessível.
+- Títulos proporcionais.
+- Botões com áreas de toque confortáveis.
+- Fotografia sem cortes inadequados.
+- Cartões adaptáveis.
+- Textos sem sobreposição.
+- Rodapé organizado verticalmente.
+- Sem deslocamento horizontal involuntário.
+- Sem elementos cortados.
+- Sem necessidade de zoom.
+
+Botões principais com altura confortável, preferencialmente próxima de 48 px.
+
+No mobile, reorganizar colunas verticalmente, manter acções essenciais
+acessíveis, evitar cabeçalhos demasiado altos e adaptar a grelha à largura
+real do dispositivo. Não reduzir textos até ficarem difíceis de ler.
+
+======================================================================
+19. DESEMPENHO, ACESSIBILIDADE E SEO
+======================================================================
+
+DESEMPENHO
+- Optimizar imagens.
+- Utilizar formatos modernos quando suportados.
+- Definir dimensões das imagens para evitar saltos de layout.
+- Utilizar carregamento progressivo quando adequado.
+- Evitar bibliotecas, scripts e animações desnecessárias.
+- Evitar efeitos que atrasem o carregamento.
+- Optimizar para ligações móveis e dispositivos Android utilizados em Angola.
+
+QUALIDADE TÉCNICA
+- Código organizado, reutilizável e sustentável.
+- Componentes consistentes.
+- Estilos coerentes.
+- Sem erros de consola.
+- Sem ligações quebradas.
+- Sem botões sem acção.
+- Sem conteúdo duplicado.
+- Sem erros de navegação.
+- Sem funcionalidades falsas.
+
+ACESSIBILIDADE
+- Contraste adequado.
+- Textos legíveis.
+- Estados de foco visíveis.
+- Navegação por teclado quando aplicável.
+- Etiquetas acessíveis nos campos.
+- Texto alternativo adequado nas imagens.
+- Botões com nomes claros.
+- Não depender apenas da cor para transmitir informação.
+
+SEO
+- Títulos e descrições claros.
+- Estrutura semântica correcta.
+- Conteúdo institucional coerente.
+- Endereço e contactos consistentes.
+- Preparação para pesquisa local em Luanda.
+- Não criar avaliações, classificações ou dados estruturados fictícios.
+
+======================================================================
+20. REGRAS ABSOLUTAS
+======================================================================
+
+1. Preservar a identidade visual JOYFARMA.
+2. Preservar a sequência das secções.
+3. Manter exactamente 10 espaços reservados para produtos em destaque.
+4. Não inventar produtos.
+5. Não inventar preços.
+6. Não inventar stock.
+7. Não inventar avaliações ou testemunhos.
+8. Não inventar certificações.
+9. Não inventar coordenadas.
+10. Não alterar contactos oficiais.
+11. Não alterar os endereços fornecidos.
+12. Não apresentar funcionalidades que não funcionam.
+13. Não utilizar fontes decorativas.
+14. Não utilizar tipografia excessivamente pequena.
+15. Não exagerar nas sombras.
+16. Não utilizar gradientes em excesso.
+17. Não sobrecarregar o cabeçalho.
+18. Não transformar o website num painel administrativo.
+19. Não criar complexidade desnecessária.
+20. Não eliminar informações importantes.
+21. Não mostrar preços no catálogo, cartões, carrinho ou mensagens automáticas.
+22. Não afirmar que uma encomenda está confirmada antes da confirmação da equipa.
+23. Não fazer afirmações médicas ou promessas terapêuticas não verificadas.
+24. Não afirmar que os testes foram realizados sem os executar.
+
+Quando faltar uma informação, não a inventar. Manter o espaço preparado ou
+identificar claramente a necessidade de confirmação.
+
+======================================================================
+21. AUDITORIA FINAL OBRIGATÓRIA
+======================================================================
+
+Antes de concluir, realizar testes reais.
+
+AUDITORIA VISUAL
+- Alinhamentos.
+- Espaçamentos.
+- Hierarquia tipográfica.
+- Cores e contraste.
+- Consistência dos cartões.
+- Proporções das imagens.
+- Desktop, tablet e mobile.
+
+AUDITORIA FUNCIONAL
+- Navegação.
+- Pesquisa.
+- Categorias.
+- Botões.
+- WhatsApp.
+- Envio de receita.
+- Contactos.
+- Google Maps.
+- Redes sociais.
+- Links do rodapé.
+- Estados dos botões e formulários.
+
+AUDITORIA DE ENCOMENDAS
+- Testar entrega ao domicílio.
+- Confirmar produtos e quantidades correctos.
+- Confirmar indicação de entrega ao domicílio.
+- Confirmar pedido de endereço.
+- Confirmar ausência de preços, subtotal e total.
+- Testar levantamento na farmácia.
+- Confirmar produtos e quantidades correctos.
+- Confirmar ausência de pedido de endereço.
+- Confirmar ausência de preços, subtotal e total.
+- Confirmar abertura do WhatsApp oficial.
+- Confirmar que o cliente apenas precisa de rever e enviar a mensagem.
+
+AUDITORIA MOBILE
+- Ecrã pequeno.
+- Navegação.
+- Botões.
+- Legibilidade.
+- Grelha de produtos.
+- Rodapé.
+- Ausência de elementos cortados.
+- Ausência de deslocamento horizontal.
+
+AUDITORIA DE CONTEÚDO
+- Contactos.
+- Endereços.
+- Horário.
+- Textos.
+- Ausência de dados inventados.
+- Ausência de preços visíveis.
+
+Corrigir os problemas encontrados. Não declarar uma auditoria concluída
+sem testes reais. Se alguma funcionalidade não puder ser testada, indicar
+claramente o que ficou por validar.
+
+======================================================================
+22. RESULTADO FINAL E INSTRUÇÃO AO GOOGLE AI STUDIO
+======================================================================
+
+Entregar um website oficial da Farmácia JOYFARMA com qualidade visual e
+técnica de uma marca farmacêutica profissional.
+
+A aparência deve ser institucional, humana, séria, moderna, premium,
+organizada, clara e confiável. A tipografia deve ser nativa, discreta e
+extremamente legível. A navegação deve ser rápida e explícita. A informação
+deve estar organizada de forma lógica.
+
+O cliente deve perceber imediatamente quem é a JOYFARMA, onde fica, que
+funciona 24 horas, que serviços oferece, como consultar produtos, como
+enviar uma receita, como encomendar e como falar com a equipa.
+
+A PRIORIDADE NÃO É TER MAIS ELEMENTOS.
+É TER OS ELEMENTOS CERTOS, ORGANIZADOS DA MELHOR FORMA POSSÍVEL.
+
+Simplicidade. Clareza. Confiança. Funcionalidade. Desempenho.
+
+INSTRUÇÃO FINAL:
+Analisa primeiro o projecto e os recursos disponíveis. Depois implementa
+o website de acordo com todas as especificações deste documento. Preserva
+dados e funcionalidades correctos que já existam, corrige inconsistências,
+não inventes informação e não te limites a explicar o que farias.
+
+Produz uma implementação funcional, organizada, responsiva e pronta para
+ser testada. No final, apresenta um resumo objectivo do que foi
+implementado, identifica informações que precisam de confirmação e lista
+os testes efectivamente realizados e os que ainda faltam.
